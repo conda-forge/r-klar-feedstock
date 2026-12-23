@@ -3,7 +3,7 @@
 
 package:
   name: r-klar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3488b3118960234bb17dbd8936be0599f769cb86dc3c324786fd397880307f0e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
